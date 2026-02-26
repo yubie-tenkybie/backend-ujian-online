@@ -5,8 +5,10 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "set NODE_OPTIONS=--openssl-legacy-provider && node index.js",
-    "dev": "set NODE_OPTIONS=--openssl-legacy-provider && nodemon index.js"
+    "scripts": {
+    "start": "node index.js",
+      "dev": "nodemon index.js"
+}
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
