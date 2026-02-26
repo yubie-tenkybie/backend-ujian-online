@@ -1,0 +1,7 @@
+node_modules
+.env
+google-service-account.json
+uploads/*.json
+*.pem
+*.key
+*.crt
